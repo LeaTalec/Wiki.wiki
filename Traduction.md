@@ -1,4 +1,4 @@
-# <img src="https://img-19.ccm2.net/wP-fnmX6SNNf2uaV8BgUrWFtXPg=/325x/7c9bc2a0baac41888dc7fa4b8a3bc520/ccm-faq/google_translate.png" width="2%"> Traduction
+# <img src="https://img-19.ccm2.net/wP-fnmX6SNNf2uaV8BgUrWFtXPg=/325x/7c9bc2a0baac41888dc7fa4b8a3bc520/ccm-faq/google_translate.png" width="3%"> Traduction
 
 > La traduction (dans son acception principale de traduction interlinguale) est le fait de faire passer un texte rédigé dans une langue (« langue source », ou « langue de départ ») dans une autre langue (« langue cible », ou « langue d'arrivée »). Elle met en relation au moins deux langues et deux cultures, et parfois deux époques.
 
